@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy | Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="/">ShopEasy</a>
+    <div class="search-wrap">
+        <input type="search" id="search" placeholder="Search products..." aria-label="Search products">
+        <button id="searchButton" type="button">Search</button>
+    </div>
+    <button class="cart-button" type="button" aria-label="Shopping cart">
+        Cart (<span id="cartCount">0</span>)
+    </button>
+</header>
+
+<nav class="nav">
+    <a href="#products">All</a>
+    <a href="#products" data-category="Electronics">Electronics</a>
+    <a href="#products" data-category="Fashion">Fashion</a>
+    <a href="#products" data-category="Home">Home &amp; Kitchen</a>
+</nav>
+
+<main>
+    <section class="hero">
+        <p class="eyebrow">EVERYDAY DEALS</p>
+        <h1>Find something you'll love.</h1>
+        <p>Explore useful picks for work, home and everything in between.</p>
+        <a class="hero-link" href="#products">Shop products</a>
+    </section>
+
+    <section class="section" id="products">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">SHOP OUR COLLECTION</p>
+                <h2>Popular products</h2>
+            </div>
+            <p id="resultCount" class="muted"></p>
+        </div>
+        <div class="products" id="productList" aria-live="polite"></div>
+    </section>
+</main>
+
+<footer>
+    <p>ShopEasy demo store · For learning purposes only</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
